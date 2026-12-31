@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalog - Amba Coffee Shop</title>
+    <link rel="icon" href="data:," />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @custom-variant dark (&:where(:root:has(#tema:checked), :root:has(#tema:checked) *));
+    </style>
+  </head>
+
+  <body
+    class="min-h-screen bg-[#f9c3d7] dark:bg-[#2a1822] font-sans text-[#4a2440] dark:text-[#fff5e9] transition-colors duration-300"
+  >
+    <header
+      class="sticky top-0 z-50 border-b-4 border-[#c94e7d] bg-[#4a2440]/90 px-4 py-3 shadow-lg backdrop-blur-xl sm:px-6"
+    >
+      <div
+        class="mx-auto flex max-w-6xl flex-wrap items-center gap-3 md:flex-nowrap"
+      >
+        <a
+          href="index2.html"
+          class="text-xl font-extrabold tracking-tight text-[#ffe0b7] sm:text-2xl"
+        >
+          Amba <span class="text-pink-300">Cafe</span>
+        </a>
+
+        <nav
+          class="ml-auto flex flex-wrap items-center gap-2"
+          aria-label="Navigasi utama"
+        >
+          <a
+            href="index2.html"
+            class="rounded-full border border-pink-200/40 bg-pink-400/20 px-4 py-2 text-sm font-bold text-white transition duration-200 hover:bg-pink-400 hover:text-[#4a2440] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-300"
+            >Beranda</a
+          >
+          <a
+            href="produk.html"
+            class="rounded-full border border-pink-200/40 bg-pink-400/20 px-4 py-2 text-sm font-bold text-white transition duration-200 hover:bg-pink-400 hover:text-[#4a2440] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-300"
+            >Produk</a
+          >
+          <a
+            href="tentang.html"
+            class="rounded-full border border-pink-200/40 bg-pink-400/20 px-4 py-2 text-sm font-bold text-white transition duration-200 hover:bg-pink-400 hover:text-[#4a2440] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-300"
+            >Tentang</a
+          >
+          <a
+            href="kontak.html"
+            class="rounded-full border border-pink-200/40 bg-pink-400/20 px-4 py-2 text-sm font-bold text-white transition duration-200 hover:bg-pink-400 hover:text-[#4a2440] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-300"
+            >Kontak</a
+          >
+          <label
+            class="cursor-pointer rounded-full bg-pink-400 p-2 text-lg shadow-md transition duration-200 hover:bg-pink-300 has-focus-visible:outline-2"
+            aria-label="Toggle mode gelap"
+          >
+            <input type="checkbox" id="tema" class="sr-only" />
+            <span class="dark:hidden">🌙</span>
+            <span class="hidden dark:inline">☀️</span>
+          </label>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-4xl px-4 py-8 sm:px-6">
+      <!-- MINUMAN -->
+      <section class="mb-10">
+        <h2 class="mb-3 text-2xl font-bold text-[#8c2f57] dark:text-pink-400">
+          Minuman
+        </h2>
+        <div
+          class="overflow-x-auto rounded-2xl border border-[#b94e7d]/30 shadow-xl"
+        >
+          <table class="w-full min-w-[300px] text-left text-sm">
+            <thead
+              class="bg-gradient-to-br from-[#f6a6c4] to-[#c94e7d] text-[#2b1018]"
+            >
+              <tr>
+                <th class="px-4 py-4" scope="col">Minuman</th>
+                <th class="px-4 py-4" scope="col">Harga</th>
+              </tr>
+            </thead>
+            <tbody
+              class="bg-white/60 dark:bg-white/[0.03] text-[#4a2440] dark:text-[#fff5e9]"
+            >
+              <tr
+                class="transition duration-150 even:bg-pink-200/30 dark:even:bg-white/5 hover:bg-pink-300/40 dark:hover:bg-pink-500/20"
+              >
+                <td class="border-b border-[#b94e7d]/20 px-4 py-4">Latte</td>
+                <td
+                  class="whitespace-nowrap border-b border-[#b94e7d]/20 px-4 py-4 font-bold text-[#8c2f57] dark:text-pink-400"
+                >
+                  Rp 25.000
+                </td>
+              </tr>
+              <tr
+                class="transition duration-150 even:bg-pink-200/30 dark:even:bg-white/5 hover:bg-pink-300/40 dark:hover:bg-pink-500/20"
+              >
+                <td class="border-b border-[#b94e7d]/20 px-4 py-4">
+                  Americano
+                </td>
+                <td
+                  class="whitespace-nowrap border-b border-[#b94e7d]/20 px-4 py-4 font-bold text-[#8c2f57] dark:text-pink-400"
+                >
+                  Rp 17.000
+                </td>
+              </tr>
+              <tr
+                class="transition duration-150 even:bg-pink-200/30 dark:even:bg-white/5 hover:bg-pink-300/40 dark:hover:bg-pink-500/20"
+              >
+                <td class="border-b border-[#b94e7d]/20 px-4 py-4">
+                  Luwak Coffee
+                </td>
+                <td
+                  class="whitespace-nowrap border-b border-[#b94e7d]/20 px-4 py-4 font-bold text-[#8c2f57] dark:text-pink-400"
+                >
+                  Rp 23.000
+                </td>
+              </tr>
+              <tr
+                class="transition duration-150 even:bg-pink-200/30 dark:even:bg-white/5 hover:bg-pink-300/40 dark:hover:bg-pink-500/20"
+              >
+                <td class="border-b border-[#b94e7d]/20 px-4 py-4">Espresso</td>
+                <td
+                  class="whitespace-nowrap border-b border-[#b94e7d]/20 px-4 py-4 font-bold text-[#8c2f57] dark:text-pink-400"
+                >
+                  Rp 17.000
+                </td>
+              </tr>
+              <tr
+                class="transition duration-150 even:bg-pink-200/30 dark:even:bg-white/5 hover:bg-pink-300/40 dark:hover:bg-pink-500/20"
+              >
+                <td class="border-b border-[#b94e7d]/20 px-4 py-4">
+                  Arabica Coffee
+                </td>
+                <td
+                  class="whitespace-nowrap border-b border-[#b94e7d]/20 px-4 py-4 font-bold text-[#8c2f57] dark:text-pink-400"
+                >
+                  Rp 15.000
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- MAKANAN -->
+      <section class="mb-10">
+        <h2 class="mb-3 text-2xl font-bold text-[#8c2f57] dark:text-pink-400">
+          Makanan
+        </h2>
+        <div
+          class="overflow-x-auto rounded-2xl border border-[#b94e7d]/30 shadow-xl"
+        >
+          <table class="w-full min-w-[300px] text-left text-sm">
+            <thead
+              class="bg-gradient-to-br from-[#f6a6c4] to-[#c94e7d] text-[#2b1018]"
+            >
+              <tr>
+                <th class="px-4 py-4" scope="col">Makanan</th>
+                <th class="px-4 py-4" scope="col">Harga</th>
+              </tr>
+            </thead>
+            <tbody
+              class="bg-white/60 dark:bg-white/[0.03] text-[#4a2440] dark:text-[#fff5e9]"
+            >
+              <tr
+                class="transition duration-150 even:bg-pink-200/30 dark:even:bg-white/5 hover:bg-pink-300/40 dark:hover:bg-pink-500/20"
+              >
+                <td class="border-b border-[#b94e7d]/20 px-4 py-4">
+                  Beef Yoshinoya Rice
+                </td>
+                <td
+                  class="whitespace-nowrap border-b border-[#b94e7d]/20 px-4 py-4 font-bold text-[#8c2f57] dark:text-pink-400"
+                >
+                  Rp 32.000
+                </td>
+              </tr>
+              <tr
+                class="transition duration-150 even:bg-pink-200/30 dark:even:bg-white/5 hover:bg-pink-300/40 dark:hover:bg-pink-500/20"
+              >
+                <td class="border-b border-[#b94e7d]/20 px-4 py-4">
+                  Chicken Katsu With Curry
+                </td>
+                <td
+                  class="whitespace-nowrap border-b border-[#b94e7d]/20 px-4 py-4 font-bold text-[#8c2f57] dark:text-pink-400"
+                >
+                  Rp 25.000
+                </td>
+              </tr>
+              <tr
+                class="transition duration-150 even:bg-pink-200/30 dark:even:bg-white/5 hover:bg-pink-300/40 dark:hover:bg-pink-500/20"
+              >
+                <td class="border-b border-[#b94e7d]/20 px-4 py-4">
+                  Fried Rice
+                </td>
+                <td
+                  class="whitespace-nowrap border-b border-[#b94e7d]/20 px-4 py-4 font-bold text-[#8c2f57] dark:text-pink-400"
+                >
+                  Rp 18.000
+                </td>
+              </tr>
+              <tr
+                class="transition duration-150 even:bg-pink-200/30 dark:even:bg-white/5 hover:bg-pink-300/40 dark:hover:bg-pink-500/20"
+              >
+                <td class="border-b border-[#b94e7d]/20 px-4 py-4">
+                  Mac n' Cheese
+                </td>
+                <td
+                  class="whitespace-nowrap border-b border-[#b94e7d]/20 px-4 py-4 font-bold text-[#8c2f57] dark:text-pink-400"
+                >
+                  Rp 28.000
+                </td>
+              </tr>
+              <tr
+                class="transition duration-150 even:bg-pink-200/30 dark:even:bg-white/5 hover:bg-pink-300/40 dark:hover:bg-pink-500/20"
+              >
+                <td class="border-b border-[#b94e7d]/20 px-4 py-4">
+                  French Fries
+                </td>
+                <td
+                  class="whitespace-nowrap border-b border-[#b94e7d]/20 px-4 py-4 font-bold text-[#8c2f57] dark:text-pink-400"
+                >
+                  Rp 14.000
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- CTA balik ke beranda -->
+      <div class="text-center">
+        <a
+          href="index2.html"
+          class="inline-block rounded-full bg-[#c94e7d] px-7 py-3 text-sm font-bold text-white shadow-lg transition duration-200 hover:bg-[#a33a62] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8c2f57]"
+          >← Kembali ke Beranda</a
+        >
+      </div>
+    </main>
+
+    <footer
+      class="mt-8 border-t border-[#b94e7d]/30 bg-[#4a2440] px-4 py-6 text-center text-sm text-[#ffe4ee]"
+    >
+      <p class="mb-2">
+        <a class="mx-2 text-[#ffd39b] underline" href="mailto:Ambacafeshop@gmail.com"
+          >Ambacafeshop@gmail.com</a
+        >
+        <a class="mx-2 text-[#ffd39b] underline" href="tel:+62811900123"
+          >0811 900 1234</a
+        >
+      </p>
+      <p class="text-[#e8c6d6]">&copy; 2026 Amba Coffee Shop</p>
+    </footer>
+  </body>
+</html>
